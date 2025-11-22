@@ -1,0 +1,37 @@
+# Flask and Web Framework
+Flask==3.0.0
+Flask-SocketIO==5.3.5
+Flask-CORS==4.0.0
+python-socketio==5.10.0
+python-engineio==4.8.0
+
+# Async/Event handling (updated for Python 3.12 compatibility)
+eventlet==0.35.2
+gevent==24.2.1
+gevent-websocket==0.10.1
+
+# AI/ML Services
+groq==0.4.1
+python-dotenv==1.0.0
+
+# Optional: MuseTalk dependencies (only if ENABLE_MUSETALK=true)
+# Uncomment these if you want to enable lip-sync video generation
+# torch==2.0.1
+# torchvision==0.15.2
+# torchaudio==2.0.2
+# transformers==4.33.0
+# opencv-python==4.8.1.78
+# imageio==2.31.1
+# imageio-ffmpeg==0.4.9
+# moviepy==1.0.3
+# omegaconf==2.3.0
+# av==10.0.0
+# scipy==1.11.3
+# librosa==0.10.1
+# pillow==10.1.0
+# numpy==1.24.3
+# ffmpeg-python==0.2.0
+
+# Utilities
+uuid==1.30
+requests==2.31.0
